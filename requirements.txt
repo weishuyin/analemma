@@ -1,0 +1,4 @@
+numpy
+matplotlib
+# Solar position calculator (NREL SPA): https://github.com/s-bear/sun-position
+sunposition>=1.2.1
