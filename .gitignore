@@ -1,3 +1,11 @@
+# OS & Python
 *.pyc
 .DS_Store
 __pycache__/
+
+# Web
+node_modules/
+web/dist/
+web/.vite/
+web/test-photos/
+*.local
